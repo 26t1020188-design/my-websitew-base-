@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Club — Arcade trên trình duyệt</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#120d20] font-sans text-[#f8f5ff] antialiased">
+  <a href="#kham-pha"
+     class="sr-only focus:not-sr-only focus:absolute focus:z-10 focus:bg-[#ddfa69] focus:p-3 focus:text-[#120d20]">
+    Bỏ qua điều hướng
+  </a>
+
+  <header class="border-b border-[#392d4b]">
+    <div class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8 xl:px-[72px]">
+      <a href="#" class="text-xl font-black tracking-tight">
+        <span aria-hidden="true" class="mr-2 inline-grid size-9 place-items-center rounded-lg bg-[#ddfa69] text-[#120d20]">✜</span>
+        PIXEL<span class="text-[#ddfa69]">CLUB</span>
+      </a>
+
+      <nav aria-label="Điều hướng chính"
+           class="order-last flex w-full flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-[#b7aec8] sm:order-none sm:w-auto">
+        <a href="#kham-pha" class="text-[#ddfa69]">Khám phá</a>
+        <a href="#thu-vien" class="hover:text-[#ddfa69]">Thể loại</a>
+        <a href="#xep-hang" class="hover:text-[#ddfa69]">Bảng xếp hạng</a>
+      </nav>
+
+      <a href="#thu-vien"
+         class="rounded-lg border border-[#392d4b] bg-[#1a1329] px-4 py-2.5 text-sm font-bold hover:border-[#ddfa69]">
+        Vào arcade <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-[1440px] px-5 sm:px-8 xl:px-[72px]">
+    <section id="kham-pha" aria-labelledby="hero-title"
+             class="grid scroll-mt-6 items-center gap-8 py-9 lg:grid-cols-[5fr_7fr] lg:gap-10">
+      <div>
+        <p class="inline-block rounded-md border border-[#483462] bg-[#261d37] px-3 py-1.5 font-mono text-xs tracking-widest text-[#c3a9ff]">
+          <span aria-hidden="true">◆</span> GAME NỔI BẬT
+        </p>
+
+        <h1 id="hero-title" class="my-5 text-6xl leading-[.94] font-black tracking-tighter sm:text-7xl xl:text-[96px]">
+          NEON<span class="block text-[#ddfa69]">DRIFT</span>
+        </h1>
+
+        <p class="max-w-[36ch] leading-relaxed text-[#b7aec8]">
+          Lướt qua thành phố neon, ôm cua sát vạch và phá kỷ lục của chính bạn.
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#neon-drift"
+             class="rounded-lg bg-[#ddfa69] px-5 py-3 text-sm font-bold text-[#120d20] hover:bg-[#edffab]">
+            <span aria-hidden="true">▶</span> Xem Neon Drift
+          </a>
+          <a href="#thu-vien"
+             class="rounded-lg border border-[#392d4b] bg-[#1a1329] px-5 py-3 text-sm font-bold hover:border-[#c3a9ff]">
+            Khám phá game <span aria-hidden="true">▦</span>
+          </a>
+        </div>
+      </div>
+      <figure class="relative overflow-hidden rounded-xl bg-[#211535]">
+        <!-- Minh họa SVG nội tuyến, không cần tải ảnh bên ngoài. -->
+        <svg viewBox="0 0 754 438" role="img" aria-labelledby="art-title"
+             class="block h-auto w-full" xmlns="http://www.w3.org/2000/svg">
+          <title id="art-title">Xe đua xanh neon lao về thành phố tím lúc hoàng hôn</title>
+          <defs>
+            <linearGradient id="sky" x2="0" y2="1">
+              <stop stop-color="#251936"/>
+              <stop offset="1" stop-color="#4e1c51"/>
+            </linearGradient>
+            <pattern id="windows" width="23" height="19" patternUnits="userSpaceOnUse">
+              <rect x="3" y="3" width="4" height="4" fill="#e682cf" opacity=".65"/>
+              <rect x="13" y="10" width="3" height="3" fill="#b58af5" opacity=".55"/>
+            </pattern>
+            <clipPath id="sun"><circle cx="378" cy="145" r="106"/></clipPath>
+            <path id="city" d="M0 229V159H25V134H44V176H59V82H69V62H88V91H104V183H121V121H148V151H165V104H186V183H213V145H239V193H260V169H278V194H308V176H329V207H362V187H384V207H406V172H433V193H452V154H478V173H494V133H522V168H543V101H559V75H581V109H602V181H619V126H640V84H669V65H687V101H703V151H726V107H746V144H754V229Z"/>
+          </defs>
+          <path fill="url(#sky)" d="M0 0h754v438H0z"/>
+          <path fill="#f2a2d8" opacity=".6"
+                d="M25 39h4v4h-4zM115 26h3v3h-3zM192 56h4v4h-4zM276 25h3v3h-3zM487 33h4v4h-4zM552 53h3v3h-3zM646 27h4v4h-4zM727 58h3v3h-3z"/>
+          <g clip-path="url(#sun)">
+            <path fill="#ff468e" d="M260 35h235v124H260z"/>
+            <path stroke="#ff468e" stroke-width="9" d="M260 168h235m-235 16h235m-235 18h235m-235 20h235m-235 21h235"/>
+          </g>
+          <use href="#city" fill="#21142f"/>
+          <use href="#city" fill="url(#windows)"/>
+          <path fill="#100b1d" d="M0 221h754v217H0z"/>
+          <path fill="#291a3e" d="M0 308l352-87h50l352 87v130H0z"/>
+          <path fill="none" stroke="#a675ec" stroke-width="5"
+                d="M0 326l355-105m47 0 352 105M80 438l282-217m30 0 282 217"/>
+          <path fill="none" stroke="#fc4e9e" stroke-width="5"
+                d="M0 262l330-41m95 0 329 41"/>
+          <path fill="none" stroke="#594176" stroke-width="3"
+                d="M0 395h754M0 356h754M42 320h670M115 286h523M192 258h370"/>
+          <ellipse cx="378" cy="394" rx="213" ry="23" fill="#100b1d"/>
+          <g shape-rendering="crispEdges">
+            <path fill="#120d20" d="M187 325h20v-33h39v-17h31v-17h38v-15h125v15h38v17h31v17h39v33h20v60h-35v18h-61v-14H283v14h-61v-18h-35z"/>
+            <path fill="#ddfa69" d="M191 326h24v-30h36v-17h31v-17h38v-15h115v15h38v17h31v17h36v30h24v47H191z"/>
+            <path fill="#2c2142" d="M246 296h15v-13h29v-17h36v-11h103v11h36v17h29v13h15v13H246z"/>
+            <path fill="#8964a2" d="M270 285h215v4H270zM255 297h246v4H255z"/>
+            <path fill="#778c16" d="M215 311h325v9H215zM193 365h369v10H193z"/>
+            <path fill="#21142f" d="M203 334h349v28H203z"/>
+            <path fill="#ff468e" d="M214 339h103v14H214zM438 339h103v14H438z"/>
+            <path fill="#ff93b9" d="M214 339h103v5H214zM438 339h103v5H438z"/>
+            <path fill="#ddfa69" d="M350 346h55v15h-55z"/>
+            <path fill="#c9b5e4" d="M228 375h69v7h-69zM458 375h69v7h-69z"/>
+          </g>
+        </svg>
+        <figcaption class="absolute bottom-3 left-3 rounded-md border border-[#55456b] bg-[#120d20] px-2.5 py-1.5 font-mono text-[10px] tracking-wider">
+          01 / 01 · ĐUA XE
+        </figcaption>
+      </figure>
+    </section>
+
+    <ul aria-label="Điểm nổi bật" class="grid gap-3 sm:grid-cols-3">
+      <li class="rounded-lg border border-[#392d4b] bg-[#1a1329] p-4">
+        <strong><span aria-hidden="true" class="mr-2 text-[#c3a9ff]">✦</span> Chơi tức thì</strong>
+        <p class="mt-1 text-sm text-[#b7aec8]">Không cần tải xuống</p>
+      </li>
+      <li class="rounded-lg border border-[#392d4b] bg-[#1a1329] p-4">
+        <strong><span aria-hidden="true" class="mr-2 text-[#c3a9ff]">▦</span> Nhiều thể loại</strong>
+        <p class="mt-1 text-sm text-[#b7aec8]">Đua xe, giải đố, phiêu lưu</p>
+      </li>
+      <li class="rounded-lg border border-[#392d4b] bg-[#1a1329] p-4">
+        <strong><span aria-hidden="true" class="mr-2 text-[#c3a9ff]">★</span> Săn kỷ lục</strong>
+        <p class="mt-1 text-sm text-[#b7aec8]">So tài trên bảng xếp hạng</p>
+      </li>
+    </ul>
+
+    <section id="thu-vien" aria-labelledby="library-title" class="scroll-mt-6 py-11">
+      <div class="mb-4">
+        <p class="font-mono text-xs tracking-widest text-[#ddfa69]">01 / THƯ VIỆN</p>
+        <h2 id="library-title" class="mt-1 text-3xl font-black tracking-tight sm:text-4xl">
+          Chọn game của bạn
+        </h2>
+        <p class="mt-2 text-sm text-[#b7aec8]">Một ván nhanh hay cả buổi tối? Tìm game hợp gu bạn.</p>
+      </div>
+
+      <!-- Radio + :has() lọc danh sách mà không cần JavaScript. -->
+      <fieldset class="group/library min-w-0">
+        <legend class="sr-only">Lọc theo thể loại</legend>
+        <div class="mb-5 flex flex-wrap gap-2">
+          <label class="relative cursor-pointer">
+            <input type="radio" name="category" value="all" class="peer sr-only" checked>
+            <span class="block rounded-md border border-[#392d4b] px-3 py-2 text-sm peer-checked:border-[#ddfa69] peer-checked:bg-[#ddfa69] peer-checked:text-[#120d20] peer-focus-visible:ring-2 peer-focus-visible:ring-[#c3a9ff]">Tất cả</span>
+          </label>
+          <label class="relative cursor-pointer">
+            <input type="radio" name="category" value="race" class="peer sr-only">
+            <span class="block rounded-md border border-[#392d4b] px-3 py-2 text-sm peer-checked:border-[#ddfa69] peer-checked:bg-[#ddfa69] peer-checked:text-[#120d20] peer-focus-visible:ring-2 peer-focus-visible:ring-[#c3a9ff]">Đua xe</span>
+          </label>
+          <label class="relative cursor-pointer">
+            <input type="radio" name="category" value="puzzle" class="peer sr-only">
+            <span class="block rounded-md border border-[#392d4b] px-3 py-2 text-sm peer-checked:border-[#ddfa69] peer-checked:bg-[#ddfa69] peer-checked:text-[#120d20] peer-focus-visible:ring-2 peer-focus-visible:ring-[#c3a9ff]">Giải đố</span>
+          </label>
+          <label class="relative cursor-pointer">
+            <input type="radio" name="category" value="adventure" class="peer sr-only">
+            <span class="block rounded-md border border-[#392d4b] px-3 py-2 text-sm peer-checked:border-[#ddfa69] peer-checked:bg-[#ddfa69] peer-checked:text-[#120d20] peer-focus-visible:ring-2 peer-focus-visible:ring-[#c3a9ff]">Phiêu lưu</span>
+          </label>
+          <label class="relative cursor-pointer">
+            <input type="radio" name="category" value="arcade" class="peer sr-only">
+            <span class="block rounded-md border border-[#392d4b] px-3 py-2 text-sm peer-checked:border-[#ddfa69] peer-checked:bg-[#ddfa69] peer-checked:text-[#120d20] peer-focus-visible:ring-2 peer-focus-visible:ring-[#c3a9ff]">Arcade</span>
+          </label>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <article id="neon-drift"
+                   class="scroll-mt-6 overflow-hidden rounded-xl border border-[#392d4b] bg-[#1a1329] group-has-[[value=puzzle]:checked]/library:hidden group-has-[[value=adventure]:checked]/library:hidden group-has-[[value=arcade]:checked]/library:hidden">
+            <div class="relative grid aspect-[2/1] place-items-center bg-[#291743]">
+              <span class="absolute top-3 left-3 rounded bg-[#ddfa69] px-2 py-1 font-mono text-[10px] font-bold text-[#120d20]">NỔI BẬT</span>
+              <svg aria-hidden="true" viewBox="0 0 120 80" class="w-32" shape-rendering="crispEdges">
+                <path fill="#fa8ed2" d="M10 40h10V30h10V20h60v10h10v10h10v30H90V60H30v10H10z"/>
+                <path fill="#e1fc75" d="M30 30h60v10H30zm-10 20h20v10H20zm60 0h20v10H80z"/>
+              </svg>
+            </div>
+            <div class="p-4">
+              <p class="font-mono text-[11px] tracking-widest text-[#fa8ed2]">ĐUA XE</p>
+              <h3 class="mt-1 text-xl font-bold">Neon Drift</h3>
+              <p class="mt-1 text-sm text-[#b7aec8]">Ôm cua xuyên thành phố neon.</p>
+            </div>
+          </article>
+
+          <article class="overflow-hidden rounded-xl border border-[#392d4b] bg-[#1a1329] group-has-[[value=race]:checked]/library:hidden group-has-[[value=adventure]:checked]/library:hidden group-has-[[value=arcade]:checked]/library:hidden">
+            <div class="grid aspect-[2/1] place-items-center bg-[#123333]">
+              <svg aria-hidden="true" viewBox="0 0 120 80" class="w-32" shape-rendering="crispEdges">
+                <path fill="#69e4bf" d="M10 10h30v10H30v20H20V20H10zm10 40h30v10H40v20H30V60H20z"/>
+                <path fill="#d9ff8b" d="M70 10h40v30h-10V20H70z"/>
+                <path fill="#69aefc" d="M50 30h20v20H50z"/>
+                <path fill="#f8de7c" d="M80 50h20v20H80z"/>
+              </svg>
+            </div>
+            <div class="p-4">
+              <p class="font-mono text-[11px] tracking-widest text-[#69e4bf]">GIẢI ĐỐ</p>
+              <h3 class="mt-1 text-xl font-bold">Block Shift</h3>
+              <p class="mt-1 text-sm text-[#b7aec8]">Xoay khối, dọn hàng, ghi điểm.</p>
+            </div>
+          </article>
+
+          <article class="overflow-hidden rounded-xl border border-[#392d4b] bg-[#1a1329] group-has-[[value=race]:checked]/library:hidden group-has-[[value=puzzle]:checked]/library:hidden group-has-[[value=arcade]:checked]/library:hidden">
+            <div class="relative grid aspect-[2/1] place-items-center bg-[#221b47]">
+              <span class="absolute top-3 left-3 rounded bg-[#392d4b] px-2 py-1 font-mono text-[10px] text-[#c5acff]">MỚI</span>
+              <svg aria-hidden="true" viewBox="0 0 120 80" class="w-32">
+                <circle cx="60" cy="40" r="39" fill="#30265c"/>
+                <path fill="#c5acff" d="M40 10h40v10h10v30H80v10h10v10H70V60H50v10H30V60h10V50H30V20h10z"/>
+                <path fill="#564987" d="M40 25h40v17H40z"/>
+                <path fill="#e4d6ff" d="M45 28h15v4H45z"/>
+              </svg>
+            </div>
+            <div class="p-4">
+              <p class="font-mono text-[11px] tracking-widest text-[#c5acff]">PHIÊU LƯU</p>
+              <h3 class="mt-1 text-xl font-bold">Moon Hopper</h3>
+              <p class="mt-1 text-sm text-[#b7aec8]">Nhảy qua những miệng hố Mặt Trăng.</p>
+            </div>
+          </article>
+
+          <article class="overflow-hidden rounded-xl border border-[#392d4b] bg-[#1a1329] group-has-[[value=race]:checked]/library:hidden group-has-[[value=puzzle]:checked]/library:hidden group-has-[[value=adventure]:checked]/library:hidden">
+            <div class="grid aspect-[2/1] place-items-center bg-[#351a39]">
+              <svg aria-hidden="true" viewBox="0 0 120 80" class="w-32" shape-rendering="crispEdges">
+                <path fill="#ffabcc" d="M55 0h10v10h10v20h10v10h10V30h10v30H75V50H45v10H15V30h10v10h10V30h10V10h10z"/>
+                <path fill="#a659db" d="M55 17h10v19H55z"/>
+                <path fill="#ffe094" d="M50 55h20v10H65v15H55V65h-5z"/>
+              </svg>
+            </div>
+            <div class="p-4">
+              <p class="font-mono text-[11px] tracking-widest text-[#ffabcc]">ARCADE</p>
+              <h3 class="mt-1 text-xl font-bold">Star Pilot</h3>
+              <p class="mt-1 text-sm text-[#b7aec8]">Lách thiên thạch, bay xa hơn.</p>
+            </div>
+          </article>
+        </div>
+      </fieldset>
+    </section>
+
+    <section id="xep-hang" aria-labelledby="ranking-title"
+             class="grid scroll-mt-6 gap-4 pb-12 lg:grid-cols-[7fr_4fr]">
+      <div class="rounded-xl border border-[#392d4b] bg-[#1a1329] p-5 sm:p-6">
+        <p class="font-mono text-xs tracking-widest text-[#ddfa69]">02 / BẢNG XẾP HẠNG</p>
+        <h2 id="ranking-title" class="mt-1 text-2xl font-black">Dẫn đầu tuần này</h2>
+        <table class="mt-2 w-full border-separate border-spacing-y-1.5 text-sm">
+          <caption class="sr-only">Điểm Neon Drift — dữ liệu minh họa</caption>
+          <thead class="sr-only">
+            <tr><th scope="col">Hạng</th><th scope="col">Người chơi</th><th scope="col">Điểm</th></tr>
+          </thead>
+          <tbody>
+            <tr class="bg-[#302744]">
+              <td class="w-12 rounded-l-md px-3 py-2 font-mono text-[#ddfa69]">01</td>
+              <th scope="row" class="py-2 text-left">TurboMèo</th>
+              <td class="rounded-r-md px-3 py-2 text-right font-mono text-[#ddfa69]">98.420</td>
+            </tr>
+            <tr class="bg-[#221a31]">
+              <td class="rounded-l-md px-3 py-2 font-mono text-[#c3a9ff]">02</td>
+              <th scope="row" class="py-2 text-left">MítPixel</th>
+              <td class="rounded-r-md px-3 py-2 text-right font-mono text-[#c3a9ff]">94.680</td>
+            </tr>
+            <tr class="bg-[#221a31]">
+              <td class="rounded-l-md px-3 py-2 font-mono text-[#f798c9]">03</td>
+              <th scope="row" class="py-2 text-left">MoonByte</th>
+              <td class="rounded-r-md px-3 py-2 text-right font-mono text-[#f798c9]">91.250</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <aside aria-labelledby="challenge-title"
+             class="relative flex flex-col items-start justify-center overflow-hidden rounded-xl border border-[#52346d] bg-[#2a1d42] p-5 sm:p-6">
+        <svg aria-hidden="true" viewBox="0 0 110 100"
+             class="pointer-events-none absolute right-4 top-8 w-24 fill-[#ab89ff] opacity-25">
+          <path d="M30 0h50v10h30v30H90v10H75v10H60v20h15v10h10v10H25V90h10V80h15V60H35V50H20V40H0V10h30zm-20 20v10h10v10h10V20zm70 0v20h10V30h10V20z"/>
+        </svg>
+        <p class="relative font-mono text-xs tracking-widest text-[#ddfa69]">03 / THỬ THÁCH TUẦN</p>
+        <h2 id="challenge-title" class="relative mt-2 text-2xl font-black">Vượt mốc 50.000!</h2>
+        <p class="relative mt-2 max-w-[27ch] text-sm leading-relaxed text-[#b7aec8]">
+          Chạm mốc 50.000 điểm trong một ván Neon Drift.
+        </p>
+        <a href="#kham-pha"
+           class="relative mt-4 rounded-md bg-[#ddfa69] px-4 py-2.5 text-sm font-bold text-[#120d20] hover:bg-[#edffab]">
+          Xem game <span aria-hidden="true">→</span>
+        </a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="border-t border-[#392d4b] bg-[#100b1d]">
+    <div class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-5 py-5 text-sm sm:px-8 xl:px-[72px]">
+      <div>
+        <p class="font-black">PIXEL CLUB</p>
+        <p class="text-[#b7aec8]">Một góc arcade trên trình duyệt.</p>
+      </div>
+      <p class="font-mono text-xs text-[#b7aec8]">© 2026 Pixel Club</p>
+    </div>
+  </footer>
+</body>
+</html>
