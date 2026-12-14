@@ -1,0 +1,60 @@
+:root {
+  --xanh-rung: #253e31;
+  --xanh-suong: #edf0e7;
+  --kem: #faf9f5;
+  --vien: #e3e6dc;
+}
+
+body {
+  background-color: var(--kem);
+  color: var(--xanh-rung);
+  font-family: system-ui, sans-serif;
+}
+
+h1,
+h2 {
+  font-family: Georgia, serif;
+}
+
+.banner {
+  background-color: var(--xanh-rung);
+  background-image:
+    linear-gradient(90deg, #18291eef, #18291e99 60%, #18291e33),
+    url("images/hero.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.nut {
+  background-color: var(--xanh-suong);
+  color: var(--xanh-rung);
+}
+
+.nut:hover {
+  background-color: white;
+}
+
+.san-pham {
+  overflow: hidden;
+  border: 1px solid var(--vien);
+  border-radius: 16px;
+  background-color: white;
+}
+
+.san-pham img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 60%;
+}
+
+.chan-trang {
+  background-color: var(--xanh-rung);
+  color: var(--kem);
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
